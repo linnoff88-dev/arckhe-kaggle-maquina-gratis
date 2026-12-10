@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<!-- Guia do kit "kaggle-maquina-gratis". Versões: PT, en/, es/. Modelo: inematds/confere-link (padrão v2, D31). Números: fontes secundárias lidas em 10/12/2026. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaggle gratis, medido — Qué máquina gratis cabe en tu tarea</title>
+<meta name="description" content="Kit gratis de INEMA. El vídeo dice que Google da 330 GB gratis; son dos máquinas. El pedido listo dice cuál cabe en tu tarea y el medidor muestra lo que tiene tu sesión.">
+<meta property="og:title" content="Kaggle gratis, medido: qué máquina cabe en tu tarea">
+<meta property="og:description" content="Kit gratis en inema.club, directo en internet.">
+<meta property="og:image" content="https://inematds.github.io/kaggle-maquina-gratis/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/kaggle-maquina-gratis/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/kaggle-maquina-gratis/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/kaggle-maquina-gratis/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "f2" "bot" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+  /* Conferidor animado (kaggle-maquina-gratis) */
+  .doc .pg{font-size:.98rem;line-height:1.6;opacity:0;transition:opacity .4s}
+  .doc .pg.on,.doc .tit.on{opacity:1}
+  .doc .tit{font:800 1.05rem Sora,sans-serif;margin:6px 0;opacity:0;transition:opacity .4s}
+  .doc mark.m{background:transparent;color:inherit;border-radius:4px;padding:0 .15em;transition:background .3s,color .3s}
+  .doc mark.m.on{background:var(--badbg);color:var(--bad);outline:1px solid var(--bad)}
+  .doc mark.m.ok.on{background:transparent;color:var(--ok);outline:1px solid var(--ok)}
+  .doc .contador{font:700 .95rem "JetBrains Mono",monospace;color:var(--mut);margin-top:10px}
+  .doc .contador b{color:var(--txt)}
+  .doc .contador.passou b{color:var(--bad)}
+  .doc .veredito.on{opacity:1}
+</style>
+</head>
+<body>
+
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">📏 kaggle-maquina-gratis</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Secciones">
+    <a href="#jeitos">Las 3 máquinas</a><a href="#importantes">Cuestiones</a><a href="#comecar">En la práctica</a><a href="#prova">Mediciones</a>
+  </nav>
+  <span class="lang" aria-label="Idioma">
+    <a href="../">PT</a>
+    <a href="../en/">EN</a>
+    <a class="on" href="./" aria-current="true">ES</a>
+  </span>
+</div></div>
+
+<!-- ========== CABECERA ========== -->
+<header class="hero" id="top"><div class="wrap">
+  <div class="h-top">
+    <h1>
+      <span class="marcao"><span class="nm">Kaggle gratis, medido</span> <span class="esp">Qué máquina gratuita sirve para tu tarea</span></span><span class="vh">: </span>
+      <span class="manchete"><span class="l">¿330 GB gratis? En parte.</span> <span class="l">Son dos máquinas.</span> <span class="l"><em>Mide la tuya primero.</em></span></span>
+    </h1>
+    <p class="lead">Viste en un video que Google ofrece gratis una computadora con 330 GB de memoria. Es cierto en parte: la cifra corresponde a una máquina y las 2 tarjetas gráficas son de otra. Este kit gratuito te dice cuál sirve para tu tarea y mide la máquina antes de que confíes en ella.</p>
+  </div>
+  <figure class="f2"><img src="../assets/banner-es.jpg" alt="Kaggle gratis, medido: descubre qué máquina gratuita sirve para tu tarea" width="1400" height="788"></figure>
+  <div class="h-bot">
+    <div class="cta">
+      <a class="btn" href="#comecar" data-copia="pedidoTxt"><span>Copiar la solicitud y empezar</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+      <a class="btn ghost" href="#jeitos">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>Las 3 máquinas</a>
+    </div>
+    <ul class="fatos">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Kit gratuito y abierto. No necesitas saber programar: solo pegas una solicitud en el chat de tu IA.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Necesitas una cuenta en Kaggle con el teléfono verificado para usar GPU y TPU.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Las cifras proceden de fuentes secundarias consultadas el 10/12/2026. Compruébalas en la pantalla de tu notebook en Kaggle.</span></li>
+    </ul>
+  </div>
+  <figure class="f1"><img src="../assets/hero.jpg" alt="Dos máquinas una al lado de la otra, una con un panel grande de memoria y otra con dos tarjetas gráficas" width="1100" height="733"></figure>
+</div></header>
+
+<main>
+
+<!-- ========== EN UNA FRASE ========== -->
+<section id="resumo"><div class="wrap"><div class="col">
+  <p class="kicker">En una frase</p>
+  <p class="frase"><strong>Quieres ejecutar una tarea exigente sin comprar una computadora nueva.</strong> Este kit gratuito incluye tres cosas:</p>
+  <ul class="tres-j">
+    <li><b>la solicitud lista para copiar</b>: describes tu tarea, pegas la solicitud en tu IA y esta te dice si puedes ejecutarla gratis en Kaggle y en qué máquina;</li>
+    <li><b>el medidor</b>: un programa pequeño que ejecutas en una celda del notebook y que muestra la memoria, los núcleos, el disco y las tarjetas gráficas que tiene realmente la máquina;</li>
+    <li><b>el ejemplo</b>: una solicitud ya completada, con la respuesta esperada, para que veas el formato.</li>
+  </ul>
+  <p class="mut">Kaggle es un sitio de Google donde ejecutas programas en un notebook desde el navegador, en máquinas de Kaggle. La solicitud funciona en cualquier chat de IA. El medidor solo usa el Python que ya viene en el notebook.</p>
+
+  <h2 style="margin-top:44px">Lo que dijo el video y lo que se puede confirmar</h2>
+  <p class="sub">El video presenta dos máquinas distintas como si fueran una sola. Según las fuentes que consulté, cada cifra corresponde a un tipo de sesión.</p>
+  <div class="duas" aria-label="Lo que dijo el video y lo que dicen las fuentes">
+    <div class="bloco">
+      <h3>El video</h3>
+      <p class="mut">"Una computadora con 330 GB de RAM y 96 núcleos, y una opción con dos tarjetas gráficas, sesiones de hasta 9 horas, todo gratis en el navegador."</p>
+    </div>
+    <div class="bloco">
+      <h3>Las fuentes</h3>
+      <p class="mut">Los 330 GB y los 96 núcleos corresponden a la computadora anfitriona de la sesión con TPU (9 h). Las dos tarjetas T4 vienen con unos 29 GB y 4 núcleos (hasta 12 h). Son sesiones distintas.</p>
+    </div>
+  </div>
+  <p class="analogia"><b>Un ejemplo cotidiano:</b> es como leer que una empresa de alquiler tiene un camión con capacidad para 20 toneladas de carga y un auto con aire acondicionado, y entender que un solo vehículo tiene ambas características.</p>
+</div></div></section>
+
+<!-- ========== PARA QUIÉN ========== -->
+<section id="quem"><div class="wrap">
+  <p class="kicker">Para quién</p>
+  <h2>Es para ti si…</h2>
+  <div class="publicos">
+    <article class="pub"><img class="quem-img" src="../assets/quem-ia.jpg" alt="Persona en casa con una computadora portátil antigua y, al lado, el panel de una máquina en la nube" loading="lazy" width="760" height="507">
+      <h3>Quieres ejecutar un modelo de IA abierto</h3>
+      <p>Tu computadora portátil no tiene tarjeta gráfica y el modelo no se ejecuta. Quieres saber si la GPU gratuita de Kaggle puede con él antes de dedicarle una tarde.</p>
+      <p class="usa">Usa: <b>la solicitud lista para copiar</b> y <b>el medidor</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-audio.jpg" alt="Periodista con auriculares mirando una transcripción en curso" loading="lazy" width="760" height="507">
+      <h3>Tienes horas de audio para transcribir</h3>
+      <p>Entrevistas, clases, reuniones. Quieres saber cuántas horas caben en la cuota semanal y qué se pierde si se interrumpe la sesión.</p>
+      <p class="usa">Usa: <b>la solicitud lista para copiar</b> y <b>el ejemplo</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-dados.jpg" alt="Analista frente a una hoja de cálculo enorme que bloquea una computadora portátil básica" loading="lazy" width="760" height="507">
+      <h3>Tienes una hoja de cálculo que bloquea tu computadora</h3>
+      <p>El archivo es demasiado grande para tu memoria. Quieres saber si la máquina de 30 GB de Kaggle te sirve o si necesitas otra opción.</p>
+      <p class="usa">Usa: <b>el medidor</b></p></article>
+  </div>
+</div></section>
+
+<!-- ========== CÓMO FUNCIONA ========== -->
+<section id="passos"><div class="wrap">
+  <figure class="largo topo-sec"><img src="../assets/banner-grade-es.jpg" alt="La promesa del video, las dos máquinas, cuál sirve para tu tarea, cómo medir la tuya, los límites y cómo empezar" loading="lazy" width="1400" height="788"></figure>
+  <hr class="risco">
+  <p class="kicker">Cómo funciona</p>
+  <h2>De tu tarea al primer notebook, en 3 pasos</h2>
+  <p class="sub">Tú describes la tarea y pulsas el botón en Kaggle. La IA y el medidor se encargan de los pasos intermedios.</p>
+  <div class="passos">
+    <article class="passo">
+      <header><span class="n">1</span><h3>Describes la tarea y pegas la solicitud</h3></header>
+      <div class="quem"><span class="tag">Tú</span><p>Copias la solicitud, escribes en el lugar indicado lo que quieres hacer y con qué cuentas hoy, y la pegas en tu IA.</p></div>
+      <p class="porque"><span>Por qué</span>La solicitud obliga a la IA a usar solo las cifras conocidas, a mencionar los límites y a esperar tu permiso antes de cambiar nada.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">2</span><h3>La IA te dice si puedes ejecutar la tarea y en qué máquina</h3></header>
+      <div class="quem"><span class="tag ia">La IA</span><p>Te dice si la tarea se puede ejecutar, elige entre usar solo el procesador, dos tarjetas gráficas o TPU, enumera los límites que se aplican a tu caso y prepara una guía para tu primer notebook en 5 pasos.</p></div>
+      <p class="porque"><span>Por qué</span>Sabes qué esperar y qué hacer antes de iniciar la máquina, y no gastas la cuota semanal a ciegas.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">3</span><h3>El medidor muestra qué tiene realmente la máquina</h3></header>
+      <div class="quem"><span class="tag prog">El programa</span><p>Se ejecuta en una celda del notebook en Kaggle y muestra la memoria, los núcleos, el disco, las tarjetas gráficas y una conclusión en una frase.</p></div>
+      <div class="quem"><span class="tag">Tú</span><p>Comparas el resultado con lo que dijeron la IA y el video. Si las cifras son distintas, guíate por lo que muestra la pantalla.</p></div>
+      <p class="porque"><span>Por qué</span>Las ofertas cambian con el tiempo. La medición de tu sesión es la única que vale hoy.</p>
+    </article>
+  </div>
+</div></section>
+
+<!-- ========== LAS 3 MÁQUINAS ========== -->
+<section id="jeitos"><div class="wrap">
+  <p class="kicker">Las 3 máquinas</p>
+  <h2>Tres tipos de sesión gratuita y para qué sirve cada uno</h2>
+  <p class="sub">Todas las cifras de abajo proceden de fuentes secundarias consultadas el 10/12/2026. No se pudo consultar la página oficial de Kaggle para este kit, así que compruébalas en la pantalla de aceleradores de tu notebook.</p>
+  <div class="jeitos-l">
+    <article class="jeito-l">
+      <div class="bloco">
+        <h3>Las cifras</h3>
+        <ul class="chips"><li>unos 30 GB de RAM</li><li>4 núcleos</li><li>sin tarjeta gráfica</li></ul>
+      </div>
+      <div class="jl-txt">
+        <span class="num">Máquina 1</span>
+        <h3>Solo procesador (CPU)</h3>
+        <p class="bom">Para tablas grandes, limpieza de datos y tareas que no necesitan una tarjeta gráfica.</p>
+        <p>Es la sesión más sencilla y la que menos te exige.</p>
+        <p class="analogia"><b>Un ejemplo cotidiano:</b> es el auto común de la empresa de alquiler: te lleva a casi cualquier lugar, pero no puede remolcar cargas pesadas.</p>
+      </div>
+    </article>
+    <article class="jeito-l">
+      <div class="bloco">
+        <h3>Las cifras</h3>
+        <ul class="chips"><li>2 tarjetas T4, unos 16 GB cada una</li><li>unos 29 GB de RAM</li><li>4 núcleos</li><li>hasta 12 h por sesión</li><li>unas 30 h por semana</li></ul>
+      </div>
+      <div class="jl-txt">
+        <span class="num">Máquina 2</span>
+        <h3>Dos tarjetas gráficas (GPU T4 x2)</h3>
+        <p class="bom">Para ejecutar modelos de IA abiertos de tamaño mediano y transcribir audio.</p>
+        <p>Es la "opción con dos tarjetas gráficas" del video. Una fuente afirma que la tarjeta P100 se retiró el 15/09/2026 y que hoy la opción son las dos T4. Solo una fuente lo afirma.</p>
+        <p class="analogia"><b>Un ejemplo cotidiano:</b> es la furgoneta de carga: puede llevar mucho más que el auto, pero tiene un límite de horas por semana.</p>
+      </div>
+    </article>
+    <article class="jeito-l">
+      <div class="bloco">
+        <h3>Las cifras</h3>
+        <ul class="chips"><li>unos 330 GB de RAM en el equipo anfitrión</li><li>96 núcleos</li><li>hasta 9 h por sesión</li><li>unas 20 h por semana</li></ul>
+      </div>
+      <div class="jl-txt">
+        <span class="num">Máquina 3</span>
+        <h3>TPU, el chip de Google para IA</h3>
+        <p class="bom">Solo sirve para código escrito para TPU (JAX, TensorFlow o PyTorch con XLA).</p>
+        <p>De aquí salen los 330 GB y los 96 núcleos del video. Esa capacidad de RAM es de la computadora que gestiona la TPU. Una fuente señala que el chip puede haber cambiado. Mira lo que muestra la pantalla de tu notebook.</p>
+        <p class="analogia"><b>Un ejemplo cotidiano:</b> es un tren: enorme y rápido, pero solo circula por las vías para las que se preparó tu carga.</p>
+      </div>
+    </article>
+  </div>
+  <div class="tabela-wrap"><table class="tabela">
+    <thead><tr><th>Sesión</th><th>RAM</th><th>Núcleos</th><th>Duración</th><th>Cuota semanal</th><th>Sirve para</th></tr></thead>
+    <tbody>
+      <tr><th>CPU</th><td>unos 30 GB</td><td>4</td><td>hasta 12 h</td><td>no encontré una cifra fiable</td><td>tablas y datos</td></tr>
+      <tr><th>GPU T4 x2</th><td>unos 29 GB</td><td>4</td><td>hasta 12 h</td><td>unas 30 h</td><td>IA abierta y audio</td></tr>
+      <tr><th>TPU</th><td>unos 330 GB (equipo anfitrión)</td><td>96</td><td>hasta 9 h</td><td>unas 20 h</td><td>código escrito para TPU</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<!-- ========== CUESTIONES IMPORTANTES ========== -->
+<section id="importantes"><div class="wrap">
+  <p class="kicker">Cuestiones importantes</p>
+  <h2>Dos preguntas antes de confiar en la cifra</h2>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>1</span>¿Entonces el video mintió?</h3>
+  <p class="sub">No se puede afirmar eso. Las cifras existen, pero corresponden a sesiones distintas. Al juntar todo en una frase, parece que una sola máquina tiene 330 GB y dos tarjetas gráficas, y las fuentes no indican eso.</p>
+  <div class="duas">
+    <div class="bloco">
+      <h3>Lo que respaldan las fuentes</h3>
+      <ul class="lista sim">
+        <li><div><strong>Hay una sesión gratuita con mucha RAM</strong><span>la de TPU, con 330 GB y 96 núcleos en el equipo anfitrión.</span></div></li>
+        <li><div><strong>Hay una sesión gratuita con 2 tarjetas gráficas</strong><span>con unos 29 GB de RAM.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>Lo que quedó sin aclarar</h3>
+      <ul class="lista">
+        <li><div><strong>Son dos máquinas distintas</strong><span>la máquina con las tarjetas gráficas tiene menos RAM.</span></div></li>
+        <li><div><strong>Hay un límite semanal</strong><span>la cuota se agota y lo que no guardes se pierde al terminar la sesión.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  <p class="analogia"><b>Un ejemplo cotidiano:</b> el anuncio muestra la sala de cine grande y la butaca reclinable, pero están en salas distintas.</p>
+  </div>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>2</span>¿Puedo usarlo para cualquier tarea?</h3>
+  <p class="sub">No. Sirve para tareas que se ajustan a los límites y que puedes ejecutar conforme a los términos de uso de Kaggle. El kit no garantiza que puedas ejecutar tu tarea: te ayuda a averiguarlo de antemano.</p>
+  <div class="duas">
+    <div class="bloco">
+      <h3>Lo que suele poder ejecutarse</h3>
+      <ul class="lista sim">
+        <li><div><strong>Modelos de IA abiertos de tamaño mediano</strong><span>en las dos tarjetas T4.</span></div></li>
+        <li><div><strong>Transcribir audio y limpiar tablas</strong><span>siempre que la tarea se ajuste a la cuota.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>Cuándo pensarlo dos veces</h3>
+      <ul class="lista">
+        <li><div><strong>Datos privados o de terceros</strong><span>no los subas sin permiso.</span></div></li>
+        <li><div><strong>Tareas que duran muchos días seguidos</strong><span>la sesión termina y la cuota es semanal.</span></div></li>
+        <li><div><strong>Cualquier tarea que dependa de un modelo muy grande</strong><span>la memoria de las tarjetas es limitada.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  <p class="analogia"><b>Un ejemplo cotidiano:</b> la biblioteca te presta el libro con un plazo de devolución y no te deja llevarte toda la colección a casa.</p>
+  </div>
+</div></section>
+
+<!-- ========== ANTES DE INSTALAR ========== -->
+<section id="precisa"><div class="wrap">
+  <p class="kicker">Antes de empezar</p>
+  <h2>Lo que necesitas y lo que el kit no promete</h2>
+  <div class="duas">
+    <div class="bloco">
+      <h3>Qué necesitas</h3>
+      <ul class="lista sim">
+        <li><div><strong>Un chat de IA.</strong><span>Claude, ChatGPT u otro. La solicitud funciona ahí sin instalar nada.</span></div></li>
+        <li><div><strong>Una cuenta en Kaggle.</strong><span>Para usar GPU, TPU e internet, las fuentes indican que debes verificar tu teléfono.</span></div></li>
+        <li><div><strong>No tienes que pagar nada.</strong><span>El kit es gratuito y el uso gratuito de Kaggle tiene una cuota. Consulta los términos de Kaggle antes de subir datos.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>El kit no promete</h3>
+      <ul class="lista">
+        <li><div><strong>Que las cifras de hoy serán las de mañana.</strong><span>Las ofertas cambian. El medidor muestra qué recursos tiene tu sesión.</span></div></li>
+        <li><div><strong>Que puedas ejecutar tu tarea.</strong><span>Te dice qué respaldan las fuentes y te permite hacer una prueba a pequeña escala.</span></div></li>
+        <li><div><strong>Que se haya consultado la página oficial.</strong><span>No se pudo abrir para este kit. Las cifras proceden de fuentes secundarias.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- ========== EN LA PRÁCTICA ========== -->
+<section id="comecar"><div class="wrap"><div class="col">
+  <p class="kicker">En la práctica</p>
+  <h2>Para empezar, pega esta solicitud en tu IA</h2>
+  <ol class="tres">
+    <li><p>Abre el chat de tu IA (ChatGPT, Claude u otra) directamente en el navegador.</p></li>
+    <li><p>Copia la solicitud de abajo, pégala en el chat y reemplaza las dos líneas entre los signos de menor y mayor por tu tarea y lo que tienes hoy.</p></li>
+    <li><p>Lee la respuesta: te dice si puedes ejecutar la tarea y en qué máquina, y te da los pasos para tu primer notebook. Luego decide.</p></li>
+  </ol>
+  <div class="pedido">
+    <div class="pedido-barra">
+      <p>La solicitud. Funciona en cualquier chat de IA, sin instalar nada.</p>
+      <button class="btn" id="copiar" type="button" data-copia="pedidoTxt">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copiar la solicitud</span></button>
+    </div>
+<pre id="pedidoTxt">Quiero saber si puedo ejecutar mi tarea en la máquina gratuita de Kaggle (kaggle.com, notebooks). Responde con palabras sencillas, sin tecnicismos.
+
+Mi tarea: &lt;describe lo que quieres hacer; por ejemplo: ejecutar un modelo de IA abierto, transcribir horas de audio, abrir una hoja de cálculo enorme&gt;
+Lo que tengo hoy: &lt;computador, memoria si la sabes, si tiene tarjeta gráfica&gt;
+
+Reglas:
+1. Di en una frase si puedo ejecutar la tarea, si puedo hacerlo con alguna limitación o si no puedo ejecutarla.
+2. Elige UNA opción y explica por qué: solo procesador (CPU), 2 GPUs T4 o TPU. La TPU solo sirve para código escrito para ella (JAX, TensorFlow o PyTorch/XLA). Si mi tarea no usa código de ese tipo, no indiques TPU.
+3. Usa solo estas cifras, tomadas de fuentes secundarias consultadas el 10/12/2026, que pueden haber cambiado: CPU con unos 30 GB de RAM y 4 núcleos; 2 GPUs T4 (unos 16 GB cada una) con unos 29 GB de RAM y 4 núcleos, sesión de hasta 12 h y cuota de unas 30 h por semana; TPU con sesión de hasta 9 h y cuota de unas 20 h por semana, y una computadora anfitriona con unos 330 GB de RAM y 96 núcleos (eso corresponde a la sesión con TPU, no a la de las GPUs); unos 20 GB de disco para guardar los archivos que se conservan. Dime que debo comprobar todo en la pantalla de aceleradores de mi notebook en Kaggle.
+4. Enumera los límites que se aplican a mi tarea: cuota semanal, fin de la sesión, pérdida de lo que no se haya guardado, cuenta con teléfono verificado para usar GPU, TPU e internet, términos de uso de Kaggle y datos privados o sensibles (no los subas).
+5. Prepara una guía para mi primer notebook en 5 pasos breves: crear el notebook, elegir el acelerador, ejecutar verifica.py (o pegar su código en una celda) para medir la máquina, ejecutar una versión pequeña de la tarea y guardar con "Save Version".
+6. No inventes cifras, precios, cuotas ni recursos. Si falta información, pregunta primero.
+7. NO crees ninguna cuenta, NO instales nada y NO cambies nada en mi computadora hasta que yo te dé permiso.</pre>
+  </div>
+
+  <h3 style="margin-top:40px">¿Quieres medir también la máquina real?</h3>
+  <p class="mut">El medidor es un programa pequeño. Para usarlo, puedes recurrir a <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> o a <a href="https://developers.openai.com/codex" target="_blank" rel="noopener">Codex</a>: son herramientas de IA que trabajan en una carpeta de tu computadora y siempre te piden permiso antes de actuar. Abre una de ellas en una carpeta tuya y pega esta otra solicitud. Te explicará el kit, esperará tu permiso y solo entonces lo descargará y lo probará.</p>
+  <div class="pedido">
+    <div class="pedido-barra">
+      <p>La solicitud para Claude Code o Codex. Solo tienes que copiarla, sin necesidad de entenderla.</p>
+      <button class="btn" id="copiar2" type="button" data-copia="pedidoTxt2">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copiar la solicitud</span></button>
+    </div>
+<pre id="pedidoTxt2">Lee el repositorio https://github.com/inematds/kaggle-maquina-gratis (el README, el PROMPT.md y el verifica.py). Explícame con palabras sencillas qué es el kit y qué muestra el medidor. No instales ni cambies nada hasta que te dé permiso. Cuando te dé permiso: descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que se completaron correctamente. Después, dime cómo pegar el código de verifica.py en una celda de un notebook de Kaggle y cómo comparar el resultado con las cifras de la guía.</pre>
+  </div>
+  <span class="vh" id="aviso" role="status" aria-live="polite"></span>
+  <div class="cartoes3">
+    <div class="bloco"><h3>¿Quieres ver un ejemplo primero?</h3><p class="mut">La <a href="https://github.com/inematds/kaggle-maquina-gratis/blob/main/exemplos/preenchido.md" target="_blank" rel="noopener">solicitud ya completada</a> muestra la tarea y la respuesta esperada.</p></div>
+    <div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">No hay instalador: solo una solicitud y un programa pequeño. Están en GitHub, el sitio donde se publica el código: <a href="https://github.com/inematds/kaggle-maquina-gratis" target="_blank" rel="noopener">github.com/inematds/kaggle-maquina-gratis</a>.</p></div>
+    <div class="bloco"><h3>¿Buscas los detalles técnicos?</h3><p class="mut">Los comandos, los datos que lee el medidor y las pruebas están en el <a href="https://github.com/inematds/kaggle-maquina-gratis#instalación-técnica" target="_blank" rel="noopener">README</a>.</p></div>
+  </div>
+</div></div></section>
+
+<!-- VIDEO: aquí va el video explicativo del proyecto cuando se publique (sección #video, D21) -->
+
+<!-- ========== MEDICIONES ========== -->
+<section id="prova"><div class="wrap">
+  <p class="kicker">Mediciones</p>
+  <h2>Lo que se probó y lo que dicen las fuentes</h2>
+  <div class="numeros">
+    <div class="numero"><b>9 de 9</b><span>pruebas automáticas del medidor pasaron el 10/12/2026: lectura de la memoria, lectura de las tarjetas gráficas y la conclusión en una frase.</span></div>
+    <div class="numero"><b>330 GB</b><span>de RAM y 96 núcleos en el equipo anfitrión de la sesión con TPU de hasta 9 h, según las fuentes. Fuente secundaria, 10/12/2026.</span></div>
+    <div class="numero"><b>unos 29 GB</b><span>de RAM y 4 núcleos para la sesión con 2 tarjetas T4, de hasta 12 h, con una cuota de unas 30 h por semana. Fuente secundaria, 10/12/2026.</span></div>
+    <div class="numero"><b>0</b><span>cifras obtenidas de la página oficial de Kaggle: depende de JavaScript y no se pudo abrir para este kit. Para eso sirve el medidor.</span></div>
+  </div>
+  <p class="sub" style="font-size:.93rem">Fuentes secundarias: <a href="https://aifree.dev/offer/kaggle-free-gpu-tpu" target="_blank" rel="noopener">aifree.dev</a>, <a href="https://fastero.com/blog/kaggle-notebooks" target="_blank" rel="noopener">fastero.com</a>, <a href="https://thedatascientist.com/kaggle-notebook-architecture-gpu-quotas-storage-layers-and-python-implementation-guide/" target="_blank" rel="noopener">The Data Scientist</a>, <a href="https://agentdeals.dev/vendor/kaggle" target="_blank" rel="noopener">AgentDeals</a>, <a href="https://aiagentskit.com/blog/google-colab-vs-kaggle-notebooks-free-gpu/" target="_blank" rel="noopener">AI Agents Kit</a> y <a href="https://medium.com/@fareedkhandev/kaggles-new-29gb-ram-gpus-the-power-you-need-absolutely-free-b458c3c501ba" target="_blank" rel="noopener">Medium</a> (en inglés). Las fuentes discrepan en algunos puntos (tiempo de inactividad, hardware de la TPU, retirada de la P100). Documentación oficial para comprobar las cifras: <a href="https://www.kaggle.com/docs/notebooks" target="_blank" rel="noopener">kaggle.com/docs/notebooks</a>. Pruebas: carpeta <a href="https://github.com/inematds/kaggle-maquina-gratis/tree/main/tests" target="_blank" rel="noopener">tests</a> del kit.</p>
+</div></section>
+
+<!-- ========== PREGUNTAS ========== -->
+<section id="perguntas"><div class="wrap"><div class="col">
+  <p class="kicker">Preguntas</p>
+  <h2>Preguntas antes de empezar</h2>
+  <div class="faq">
+    <details><summary>¿Necesito saber programar?</summary><p>Para usar la solicitud, basta con pegarla en el chat y leer la respuesta. Para usar el medidor, pegas el código ya preparado en una celda del notebook y pulsas ejecutar. Claude Code o Codex pueden guiarte en ese paso.</p></details>
+    <details><summary>¿Cuesta algo?</summary><p>El kit es gratuito. El uso gratuito de Kaggle tiene una cuota semanal y las fuentes no mencionan cargos en el plan gratuito. Consulta los términos de Kaggle.</p></details>
+    <details><summary>¿Por qué no usar directamente los 330 GB?</summary><p>Porque están en la sesión con TPU, que solo ejecuta código escrito para TPU. Para un modelo de IA común, la sesión indicada es la de 2 tarjetas gráficas, con unos 29 GB de RAM.</p></details>
+    <details><summary>¿Y si las cifras de mi notebook son distintas?</summary><p>Guíate por lo que muestra tu pantalla. Las fuentes discrepan en algunos puntos y la oferta cambia. Ejecuta el medidor y toma las cifras de la guía como punto de partida.</p></details>
+    <details><summary>¿Qué pierdo cuando termina la sesión?</summary><p>Lo que no guardes se pierde. Las fuentes mencionan unos 20 GB de disco para conservar archivos. Guardar una versión del notebook ("Save Version") conserva tus archivos.</p></details>
+    <details><summary>¿Puedo subir datos de clientes o de terceros?</summary><p>Solo con permiso y tras leer los términos de Kaggle. La solicitud le pide a la IA que te lo recuerde en su respuesta.</p></details>
+  </div>
+</div></div></section>
+
+<!-- ========== CIERRE ========== -->
+<section class="fecho"><div class="wrap">
+  <h2>¿La máquina gratuita que viste en un video sirve realmente para tu tarea?</h2>
+  <p>El kit Kaggle gratis, medido está disponible gratis en <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, directamente en internet.</p>
+  <div class="cta"><a class="btn" href="#comecar">Ir a la solicitud</a></div>
+  <p class="tresv"><a href="https://github.com/inematds/kaggle-maquina-gratis/blob/main/PROMPT.md" target="_blank" rel="noopener">La solicitud lista para copiar</a><a href="https://github.com/inematds/kaggle-maquina-gratis/blob/main/exemplos/preenchido.md" target="_blank" rel="noopener">El ejemplo completado</a><a href="https://github.com/inematds/kaggle-maquina-gratis" target="_blank" rel="noopener">El kit en GitHub</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Pie de página">
+    <span>kaggle-maquina-gratis · kit de INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/kaggle-maquina-gratis" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+<script>
+/* Textos da interface (traduzir nas versões en/ e es/) */
+var T={temaClaro:'Tema claro',temaEscuro:'Tema escuro',copiado:'Copiado',avisoCopiado:'Pedido copiado.',selecione:'Selecione o texto e copie',pausar:'Pausar',repetir:'Repetir'};
+(function(){
+  var K='kaggle-maquina-gratis-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var av=document.getElementById('aviso');
+  [].forEach.call(document.querySelectorAll('[data-copia]'),function(bt){
+    var lb=bt.querySelector('span'), tx=document.getElementById(bt.getAttribute('data-copia')), orig=lb.textContent, timer;
+    function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+      timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+    function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+      var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+    function direto(){
+      var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+      a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+      var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(a); return feito;
+    }
+    bt.addEventListener('click',function(){
+      if(direto()){ ok(); return; }
+      var resolvido=false;
+      function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+        setTimeout(fim(falhou),1500);
+      }else{ falhou(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>

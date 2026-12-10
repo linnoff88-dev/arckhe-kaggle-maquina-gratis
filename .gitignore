@@ -1,0 +1,4 @@
+fonte/
+__pycache__/
+dub_work/
+*.codex.log
