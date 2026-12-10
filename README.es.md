@@ -26,6 +26,7 @@ Lee el repositorio https://github.com/inematds/kaggle-maquina-gratis (el README,
 
 ## Qué no hace
 
+- El medidor aún no se ha ejecutado dentro de un notebook de Kaggle: solo se probó localmente (9 pruebas).
 - No garantiza que las cifras de hoy sean las de mañana: la oferta gratuita cambia.
 - No garantiza que la máquina pueda con tu tarea: indica qué respaldan las fuentes y te pide que hagas una prueba a pequeña escala.
 - No consultó la documentación oficial de Kaggle: las cifras provienen de fuentes secundarias (aifree.dev, fastero.com, thedatascientist.com, agentdeals.dev, aiagentskit.com y un artículo en Medium), que discrepan en algunos puntos (tiempo de inactividad, hardware de la TPU y retirada de la tarjeta P100).
@@ -69,7 +70,7 @@ cd kaggle-maquina-gratis
 python3 verifica.py
 ```
 
-En un notebook de Kaggle, pega el contenido de `verifica.py` en una celda y ejecútalo (o usa `!python3 verifica.py` después de subir el archivo). Salida real de la computadora donde se creó el kit (no es una máquina de Kaggle):
+**Aún no se ha ejecutado dentro de un notebook de Kaggle:** solo se probó en la computadora de quien hizo el kit. El uso de abajo es el previsto, no confirmado. En un notebook de Kaggle, pega el contenido de `verifica.py` en una celda y ejecútalo (o usa `!python3 verifica.py` después de subir el archivo). Salida real de la computadora donde se creó el kit (no es una máquina de Kaggle):
 
 ```text
 RAM total: 118.6 GB
@@ -95,7 +96,7 @@ python3 -I -m unittest discover -s tests
 1. 🧠 **Describes la tarea** y pegas la petición de [PROMPT.md](PROMPT.md) en tu IA (o usas la petición de la guía).
 2. 🤖 **La IA responde** si la tarea es viable, en qué máquina (CPU, 2 GPU T4 o TPU), cuáles son los límites y qué pasos seguir para el primer notebook, sin cambiar nada hasta que le des el visto bueno.
 3. 🧠 **Creas el notebook en Kaggle** y eliges el acelerador en la pantalla del notebook.
-4. ⚙️ **El medidor se ejecuta** en una celda: `python3 verifica.py` muestra la RAM, los núcleos, el espacio en disco y las tarjetas gráficas.
+4. ⚙️ **El medidor está hecho para ejecutarse** en una celda (aún no probado en Kaggle): `python3 verifica.py` muestra la RAM, los núcleos, el espacio en disco y las tarjetas gráficas.
 5. 🧠 **Comparas el resultado** con las cifras de la guía y con la pantalla de aceleradores. Si las cifras difieren, toma las que mostró la máquina.
 6. 🧠 **Ejecutas una versión pequeña** de la tarea y la guardas con "Save Version" antes de ejecutar el resto.
 

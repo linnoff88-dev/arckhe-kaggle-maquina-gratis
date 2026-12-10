@@ -26,6 +26,7 @@ Quer só o pedido, sem instalar nada? Ele está no [PROMPT.md](PROMPT.md): cole 
 
 ## O que ele não faz
 
+- O medidor ainda não foi rodado dentro de um notebook do Kaggle: só foi testado localmente (9 testes).
 - Não garante que os números de hoje serão os de amanhã: a oferta grátis muda.
 - Não garante que a sua tarefa cabe: diz o que as fontes sustentam e manda testar em pequeno.
 - Não leu a documentação oficial do Kaggle: os números são de fontes secundárias (aifree.dev, fastero.com, thedatascientist.com, agentdeals.dev, aiagentskit.com e um artigo no Medium), que divergem em alguns pontos (tempo ocioso, hardware do TPU, aposentadoria da placa P100).
@@ -69,7 +70,7 @@ cd kaggle-maquina-gratis
 python3 verifica.py
 ```
 
-Num notebook do Kaggle, cole o conteúdo do `verifica.py` numa célula e execute (ou use `!python3 verifica.py` depois de enviar o arquivo). Saída de verdade, no computador onde o kit foi construído (não é uma máquina do Kaggle):
+**Ainda não foi rodado dentro de um notebook do Kaggle:** só foi testado no computador de quem fez o kit. A forma de uso abaixo é a pretendida, não confirmada. Num notebook do Kaggle, cole o conteúdo do `verifica.py` numa célula e execute (ou use `!python3 verifica.py` depois de enviar o arquivo). Saída de verdade, no computador onde o kit foi construído (não é uma máquina do Kaggle):
 
 ```text
 RAM total: 118.6 GB
@@ -95,7 +96,7 @@ python3 -I -m unittest discover -s tests
 1. 🧠 **Você descreve a tarefa** e cola o pedido do [PROMPT.md](PROMPT.md) na sua IA (ou o pedido do guia).
 2. 🤖 **A IA responde** se cabe, em qual máquina (CPU, 2 GPUs T4 ou TPU), quais são os limites e o roteiro do primeiro notebook, sem mudar nada antes do seu sim.
 3. 🧠 **Você cria o notebook no Kaggle** e escolhe a aceleradora na tela do notebook.
-4. ⚙️ **O medidor roda** numa célula: `python3 verifica.py` mostra RAM, núcleos, disco e placas de vídeo.
+4. ⚙️ **O medidor foi feito para rodar** numa célula (ainda não testado no Kaggle): `python3 verifica.py` mostra RAM, núcleos, disco e placas de vídeo.
 5. 🧠 **Você compara** com os números do guia e com a tela de aceleradores. Se forem outros, vale o que a máquina mostrou.
 6. 🧠 **Você roda uma versão pequena** da tarefa e salva com "Save Version" antes de rodar o resto.
 
