@@ -22,7 +22,7 @@ Open Claude Code or Codex in a folder of your own and paste:
 Read the repository at https://github.com/inematds/kaggle-maquina-gratis (the README, PROMPT.md, and verifica.py). Explain in plain language what the kit is and what the script measures. Don't install or change anything until I say yes. Once I say yes, download the kit into a folder of mine, run the tests, and show me that they passed. Then tell me how to paste the code from verifica.py into a cell in a Kaggle notebook and compare the result with the numbers in the guide.
 ```
 
-Just want the prompt without installing anything? It's in [PROMPT.md](PROMPT.md). Fill in your task and paste it into your AI chat. A completed example is in [exemplos/preenchido.md](exemplos/preenchido.md).
+Just want the prompt without installing anything? It's in [PROMPT.md](PROMPT.md) (in Portuguese). Fill in your task and paste it into your AI chat. A completed example is in [exemplos/preenchido.md](exemplos/preenchido.md) (in Portuguese).
 
 ## What it doesn't do
 
@@ -81,6 +81,8 @@ Sinal de TPU no ambiente: não
 Conclusão: parece uma sessão só com processador (CPU)
 ```
 
+The meter prints its results in Portuguese.
+
 The script reads `/proc/meminfo` for RAM, counts the CPU cores available to the process, checks disk space in `/kaggle/working` (or the current directory outside Kaggle), detects GPUs through `nvidia-smi`, and checks for TPU environment variables. It runs offline and downloads nothing. It reports a likely TPU host when it finds at least 200 GB of RAM and at least 64 cores, or when it finds a TPU environment variable.
 
 ### Run the tests
@@ -93,7 +95,7 @@ The 9 tests cover memory readings, GPU detection (two T4s, empty output, and mal
 
 ## The process from start to finish
 
-1. 🧠 **Describe your task** and paste the prompt from [PROMPT.md](PROMPT.md) into your AI chat (or use the prompt from the guide).
+1. 🧠 **Describe your task** and paste the prompt from [PROMPT.md](PROMPT.md) (in Portuguese) into your AI chat (or use the prompt from the guide).
 2. 🤖 **The AI tells you** whether your task fits, which machine to use (CPU, 2 T4 GPUs, or TPU), what the limits are, and how to set up your first notebook. It waits for your approval before changing anything.
 3. 🧠 **Create the notebook on Kaggle** and choose an accelerator in the notebook settings.
 4. ⚙️ **The script is meant to run** in a cell (not yet tested on Kaggle). `python3 verifica.py` shows RAM, CPU cores, disk space, and GPUs.

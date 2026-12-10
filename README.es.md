@@ -22,7 +22,7 @@ Abre Claude Code o Codex en una carpeta tuya y pega esto:
 Lee el repositorio https://github.com/inematds/kaggle-maquina-gratis (el README, PROMPT.md y verifica.py). Explícame en lenguaje sencillo qué es el kit y qué muestra el medidor. No instales ni cambies nada hasta que te dé el visto bueno. Cuando te lo dé: descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que se han superado. Después dime cómo pegar el código de verifica.py en una celda de un notebook de Kaggle y cómo comparar el resultado con las cifras de la guía.
 ```
 
-¿Solo quieres la petición, sin instalar nada? Está en [PROMPT.md](PROMPT.md): pégala en el chat de tu IA y añade los detalles de tu tarea. En [exemplos/preenchido.md](exemplos/preenchido.md) hay un ejemplo completo.
+¿Solo quieres la petición, sin instalar nada? Está en [PROMPT.md](PROMPT.md) (en portugués): pégala en el chat de tu IA y añade los detalles de tu tarea. En [exemplos/preenchido.md](exemplos/preenchido.md) (en portugués) hay un ejemplo completo.
 
 ## Qué no hace
 
@@ -81,6 +81,8 @@ Sinal de TPU no ambiente: não
 Conclusão: parece uma sessão só com processador (CPU)
 ```
 
+El medidor imprime sus resultados en portugués.
+
 El medidor consulta `/proc/meminfo` (RAM), los núcleos disponibles para el proceso, el espacio en disco de `/kaggle/working` (o de la carpeta actual fuera de Kaggle), las tarjetas gráficas mediante `nvidia-smi` y las variables de entorno de TPU. No descarga nada ni usa internet. La conclusión «parece un anfitrión de TPU» aparece cuando hay al menos 200 GB de RAM y 64 núcleos, o cuando existe una variable de entorno de TPU.
 
 ### Ejecutar las pruebas
@@ -93,7 +95,7 @@ python3 -I -m unittest discover -s tests
 
 ## El proceso, de principio a fin
 
-1. 🧠 **Describes la tarea** y pegas la petición de [PROMPT.md](PROMPT.md) en tu IA (o usas la petición de la guía).
+1. 🧠 **Describes la tarea** y pegas la petición de [PROMPT.md](PROMPT.md) (en portugués) en tu IA (o usas la petición de la guía).
 2. 🤖 **La IA responde** si la tarea es viable, en qué máquina (CPU, 2 GPU T4 o TPU), cuáles son los límites y qué pasos seguir para el primer notebook, sin cambiar nada hasta que le des el visto bueno.
 3. 🧠 **Creas el notebook en Kaggle** y eliges el acelerador en la pantalla del notebook.
 4. ⚙️ **El medidor está hecho para ejecutarse** en una celda (aún no probado en Kaggle): `python3 verifica.py` muestra la RAM, los núcleos, el espacio en disco y las tarjetas gráficas.
