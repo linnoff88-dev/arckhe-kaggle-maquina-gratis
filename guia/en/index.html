@@ -1,17 +1,18 @@
 <!DOCTYPE html>
-<!-- Guia do kit "kaggle-maquina-gratis". Versões: PT, en/, es/. Modelo: inematds/confere-link (padrão v2, D31). Números: fontes secundárias lidas em 2026-12-10. -->
+<!-- Guia do kit "kaggle-maquina-gratis". Versões: PT, en/, es/. Modelo: linnoff88-dev/confere-link (padrão v2, D31). Números: fontes secundárias lidas em 2026-12-10. -->
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Free Kaggle, measured — Which free machine fits your task</title>
-<meta name="description" content="Free INEMA kit. The video says Google gives 330 GB for free; they are two machines. The ready prompt tells you which one fits your task and the meter shows what your session has.">
+<meta name="description" content="Free ARCKHÉ AI kit. The video says Google gives 330 GB for free; they are two machines. The ready prompt tells you which one fits your task and the meter shows what your session has.">
 <meta property="og:title" content="Free Kaggle, measured: which machine fits your task">
-<meta property="og:description" content="Free kit on inema.club, straight on the web.">
-<meta property="og:image" content="https://inematds.github.io/kaggle-maquina-gratis/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/kaggle-maquina-gratis/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/kaggle-maquina-gratis/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/kaggle-maquina-gratis/guia/es/">
+<meta property="og:description" content="Free kit on arckhe, straight on the web.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-kaggle-maquina-gratis/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-kaggle-maquina-gratis/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-kaggle-maquina-gratis/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-kaggle-maquina-gratis/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -19,18 +20,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -41,7 +42,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -55,7 +56,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -68,11 +69,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -241,7 +242,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -290,9 +291,7 @@
   <span class="marca">
     <a class="logo" href="#top">📏 kaggle-maquina-gratis</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-kaggle-maquina-gratis" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Sections">
     <a href="#jeitos">The 3 machines</a><a href="#importantes">Key questions</a><a href="#comecar">Getting started</a><a href="#prova">Measurements</a>
@@ -570,7 +569,7 @@ Rules:
 
   <h3 style="margin-top:40px">Want to measure the actual machine too?</h3>
   <p class="mut">The hardware checker is a small program that has yet to run in a Kaggle notebook. To test it on your computer, use <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> or <a href="https://developers.openai.com/codex" target="_blank" rel="noopener">Codex</a>. These AI tools work in a folder on your computer and always ask for permission before acting. Open one in a folder of your choice and paste this second prompt. The AI will explain the kit and wait for your approval before downloading and testing it.</p>
-  <p class="mut"><b>Using the checker on your own?</b> You can do it without writing code. Open <a href="https://github.com/inematds/kaggle-maquina-gratis/blob/main/verifica.py" target="_blank" rel="noopener">verifica.py (in Portuguese)</a> on GitHub, copy its contents, paste them into a cell in a Kaggle notebook, and press the Run button (the triangle). You don't have to type any code. If you prefer, you can skip the checker. The prompt above already tells you whether the task fits, and the notebook's accelerator settings show the machine you selected.</p>
+  <p class="mut"><b>Using the checker on your own?</b> You can do it without writing code. Open <a href="https://github.com/linnoff88-dev/arckhe-kaggle-maquina-gratis/blob/main/verifica.py" target="_blank" rel="noopener">verifica.py (in Portuguese)</a> on GitHub, copy its contents, paste them into a cell in a Kaggle notebook, and press the Run button (the triangle). You don't have to type any code. If you prefer, you can skip the checker. The prompt above already tells you whether the task fits, and the notebook's accelerator settings show the machine you selected.</p>
   <p class="mut">The meter prints its results in Portuguese.</p>
   <div class="pedido">
     <div class="pedido-barra">
@@ -578,13 +577,13 @@ Rules:
       <button class="btn" id="copiar2" type="button" data-copia="pedidoTxt2">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy the prompt</span></button>
     </div>
-<pre id="pedidoTxt2">Read the repository at https://github.com/inematds/kaggle-maquina-gratis (the README, PROMPT.md, and verifica.py). Explain in plain language what the kit is and what the hardware checker shows. Do not install or change anything until I say yes. Once I say yes, download the kit into a folder of my choice, run the tests, and show me that they passed. Then tell me how to paste the verifica.py code into a cell in a Kaggle notebook and compare the result with the figures in the guide.</pre>
+<pre id="pedidoTxt2">Read the repository at https://github.com/linnoff88-dev/arckhe-kaggle-maquina-gratis (the README, PROMPT.md, and verifica.py). Explain in plain language what the kit is and what the hardware checker shows. Do not install or change anything until I say yes. Once I say yes, download the kit into a folder of my choice, run the tests, and show me that they passed. Then tell me how to paste the verifica.py code into a cell in a Kaggle notebook and compare the result with the figures in the guide.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
-    <div class="bloco"><h3>Want to see an example first?</h3><p class="mut">The <a href="https://github.com/inematds/kaggle-maquina-gratis/blob/main/exemplos/preenchido.md" target="_blank" rel="noopener">completed prompt (in Portuguese)</a> shows the task and the expected response.</p></div>
-    <div class="bloco"><h3>Where can I download it?</h3><p class="mut">The kit consists of a prompt and a small program, both available publicly on GitHub without an installer. <a href="https://github.com/inematds/kaggle-maquina-gratis" target="_blank" rel="noopener">github.com/inematds/kaggle-maquina-gratis</a>.</p></div>
-    <div class="bloco"><h3>Looking for technical details?</h3><p class="mut">The <a href="https://github.com/inematds/kaggle-maquina-gratis#technical-installation" target="_blank" rel="noopener">README</a> covers the commands, what the checker reads, and the tests.</p></div>
+    <div class="bloco"><h3>Want to see an example first?</h3><p class="mut">The <a href="https://github.com/linnoff88-dev/arckhe-kaggle-maquina-gratis/blob/main/exemplos/preenchido.md" target="_blank" rel="noopener">completed prompt (in Portuguese)</a> shows the task and the expected response.</p></div>
+    <div class="bloco"><h3>Where can I download it?</h3><p class="mut">The kit consists of a prompt and a small program, both available publicly on GitHub without an installer. <a href="https://github.com/linnoff88-dev/arckhe-kaggle-maquina-gratis" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-kaggle-maquina-gratis</a>.</p></div>
+    <div class="bloco"><h3>Looking for technical details?</h3><p class="mut">The <a href="https://github.com/linnoff88-dev/arckhe-kaggle-maquina-gratis#technical-installation" target="_blank" rel="noopener">README</a> covers the commands, what the checker reads, and the tests.</p></div>
   </div>
 </div></div></section>
 
@@ -600,7 +599,7 @@ Rules:
     <div class="numero"><b>about 29 GB</b><span>of RAM and 4 cores for the session with 2 T4 cards, lasting up to 12 h, with a quota of about 30 h per week. Secondary source, December 10, 2026.</span></div>
     <div class="numero"><b>0</b><span>figures obtained from Kaggle's official page. It requires JavaScript and the kit couldn't open it. That's why the kit includes a hardware checker.</span></div>
   </div>
-  <p class="sub" style="font-size:.93rem">Secondary sources (in English) include <a href="https://aifree.dev/offer/kaggle-free-gpu-tpu" target="_blank" rel="noopener">aifree.dev</a>, <a href="https://fastero.com/blog/kaggle-notebooks" target="_blank" rel="noopener">fastero.com</a>, <a href="https://thedatascientist.com/kaggle-notebook-architecture-gpu-quotas-storage-layers-and-python-implementation-guide/" target="_blank" rel="noopener">The Data Scientist</a>, <a href="https://agentdeals.dev/vendor/kaggle" target="_blank" rel="noopener">AgentDeals</a>, <a href="https://aiagentskit.com/blog/google-colab-vs-kaggle-notebooks-free-gpu/" target="_blank" rel="noopener">AI Agents Kit</a>, and <a href="https://medium.com/@fareedkhandev/kaggles-new-29gb-ram-gpus-the-power-you-need-absolutely-free-b458c3c501ba" target="_blank" rel="noopener">Medium</a>. The sources disagree on some details (idle time, TPU hardware, and the retirement of the P100). You can consult the official documentation at <a href="https://www.kaggle.com/docs/notebooks" target="_blank" rel="noopener">kaggle.com/docs/notebooks</a>. The kit's tests are in the <a href="https://github.com/inematds/kaggle-maquina-gratis/tree/main/tests" target="_blank" rel="noopener">tests</a> folder.</p>
+  <p class="sub" style="font-size:.93rem">Secondary sources (in English) include <a href="https://aifree.dev/offer/kaggle-free-gpu-tpu" target="_blank" rel="noopener">aifree.dev</a>, <a href="https://fastero.com/blog/kaggle-notebooks" target="_blank" rel="noopener">fastero.com</a>, <a href="https://thedatascientist.com/kaggle-notebook-architecture-gpu-quotas-storage-layers-and-python-implementation-guide/" target="_blank" rel="noopener">The Data Scientist</a>, <a href="https://agentdeals.dev/vendor/kaggle" target="_blank" rel="noopener">AgentDeals</a>, <a href="https://aiagentskit.com/blog/google-colab-vs-kaggle-notebooks-free-gpu/" target="_blank" rel="noopener">AI Agents Kit</a>, and <a href="https://medium.com/@fareedkhandev/kaggles-new-29gb-ram-gpus-the-power-you-need-absolutely-free-b458c3c501ba" target="_blank" rel="noopener">Medium</a>. The sources disagree on some details (idle time, TPU hardware, and the retirement of the P100). You can consult the official documentation at <a href="https://www.kaggle.com/docs/notebooks" target="_blank" rel="noopener">kaggle.com/docs/notebooks</a>. The kit's tests are in the <a href="https://github.com/linnoff88-dev/arckhe-kaggle-maquina-gratis/tree/main/tests" target="_blank" rel="noopener">tests</a> folder.</p>
 </div></section>
 
 <!-- ========== QUESTIONS ========== -->
@@ -620,18 +619,18 @@ Rules:
 <!-- ========== CLOSING ========== -->
 <section class="fecho"><div class="wrap">
   <h2>Can the free machine you saw in a video actually handle your task?</h2>
-  <p>The Free Kaggle Machines, Measured kit is available free online at <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>.</p>
+  <p>The Free Kaggle Machines, Measured kit is available free online at <a href="https://linnoff88-dev.github.io/arckhe-kaggle-maquina-gratis" target="_blank" rel="noopener">arckhe</a>.</p>
   <div class="cta"><a class="btn" href="#comecar">Go to the prompt</a></div>
-  <p class="tresv"><a href="https://github.com/inematds/kaggle-maquina-gratis/blob/main/PROMPT.md" target="_blank" rel="noopener">The ready-to-use prompt (in Portuguese)</a><a href="https://github.com/inematds/kaggle-maquina-gratis/blob/main/exemplos/preenchido.md" target="_blank" rel="noopener">The completed example (in Portuguese)</a><a href="https://github.com/inematds/kaggle-maquina-gratis" target="_blank" rel="noopener">The kit on GitHub</a></p>
+  <p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-kaggle-maquina-gratis/blob/main/PROMPT.md" target="_blank" rel="noopener">The ready-to-use prompt (in Portuguese)</a><a href="https://github.com/linnoff88-dev/arckhe-kaggle-maquina-gratis/blob/main/exemplos/preenchido.md" target="_blank" rel="noopener">The completed example (in Portuguese)</a><a href="https://github.com/linnoff88-dev/arckhe-kaggle-maquina-gratis" target="_blank" rel="noopener">The kit on GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
-    <span>kaggle-maquina-gratis · an INEMA kit</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/kaggle-maquina-gratis" target="_blank" rel="noopener">GitHub</a>
+    <span>kaggle-maquina-gratis · an ARCKHÉ AI kit</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-kaggle-maquina-gratis" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-kaggle-maquina-gratis" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>

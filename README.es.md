@@ -1,6 +1,6 @@
 # kaggle-maquina-gratis
 
-[![Kaggle gratis, puesto a prueba: descubre qué máquina gratuita sirve para tu tarea](guia/assets/banner-es.jpg)](https://inematds.github.io/kaggle-maquina-gratis/guia/es/)
+[![Kaggle gratis, puesto a prueba: descubre qué máquina gratuita sirve para tu tarea](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kaggle-maquina-gratis/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,14 +12,14 @@
 
 ## 📖 Guía de uso
 
-Guía completa (sin tecnicismos): **https://inematds.github.io/kaggle-maquina-gratis/guia/es/**
+Guía completa (sin tecnicismos): **https://linnoff88-dev.github.io/arckhe-kaggle-maquina-gratis/guia/es/**
 
 ## Para empezar sin programar
 
 Abre Claude Code o Codex en una carpeta tuya y pega esto:
 
 ```text
-Lee el repositorio https://github.com/inematds/kaggle-maquina-gratis (el README, PROMPT.md y verifica.py). Explícame en lenguaje sencillo qué es el kit y qué muestra el medidor. No instales ni cambies nada hasta que te dé el visto bueno. Cuando te lo dé: descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que se han superado. Después dime cómo pegar el código de verifica.py en una celda de un notebook de Kaggle y cómo comparar el resultado con las cifras de la guía.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-kaggle-maquina-gratis (el README, PROMPT.md y verifica.py). Explícame en lenguaje sencillo qué es el kit y qué muestra el medidor. No instales ni cambies nada hasta que te dé el visto bueno. Cuando te lo dé: descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que se han superado. Después dime cómo pegar el código de verifica.py en una celda de un notebook de Kaggle y cómo comparar el resultado con las cifras de la guía.
 ```
 
 ¿Solo quieres la petición, sin instalar nada? Está en [PROMPT.md](PROMPT.md) (en portugués): pégala en el chat de tu IA y añade los detalles de tu tarea. En [exemplos/preenchido.md](exemplos/preenchido.md) (en portugués) hay un ejemplo completo.
@@ -60,7 +60,7 @@ Disco: unos 20 GB de almacenamiento en `/kaggle/working` (lo que no guardes se p
 ### Descargar
 
 ```bash
-git clone https://github.com/inematds/kaggle-maquina-gratis.git
+git clone https://github.com/linnoff88-dev/arckhe-kaggle-maquina-gratis.git
 cd kaggle-maquina-gratis
 ```
 
@@ -110,4 +110,4 @@ python3 -I -m unittest discover -s tests
 
 ---
 
-[Guía](https://inematds.github.io/kaggle-maquina-gratis/guia/es/) · [INEMA.CLUB](https://inema.club)
+[Guía](https://linnoff88-dev.github.io/arckhe-kaggle-maquina-gratis/guia/es/) · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-kaggle-maquina-gratis)

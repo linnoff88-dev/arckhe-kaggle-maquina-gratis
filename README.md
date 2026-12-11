@@ -1,6 +1,6 @@
 # kaggle-maquina-gratis
 
-[![Kaggle grátis, medido: descubra qual máquina grátis cabe na sua tarefa](guia/assets/banner.jpg)](https://inematds.github.io/kaggle-maquina-gratis/guia/)
+[![Kaggle grátis, medido: descubra qual máquina grátis cabe na sua tarefa](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kaggle-maquina-gratis/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,14 +12,14 @@
 
 ## 📖 Guia de uso
 
-Guia completo (sem nada técnico): **https://inematds.github.io/kaggle-maquina-gratis/guia/**
+Guia completo (sem nada técnico): **https://linnoff88-dev.github.io/arckhe-kaggle-maquina-gratis/guia/**
 
 ## Para começar sem programar
 
 Abra o Claude Code ou o Codex numa pasta sua e cole:
 
 ```text
-Leia o repositório https://github.com/inematds/kaggle-maquina-gratis (o README, o PROMPT.md e o verifica.py). Me explique em linguagem simples o que é o kit e o que o medidor mostra. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois me diga como colar o código do verifica.py numa célula de um notebook do Kaggle e como comparar o resultado com os números do guia.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-kaggle-maquina-gratis (o README, o PROMPT.md e o verifica.py). Me explique em linguagem simples o que é o kit e o que o medidor mostra. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois me diga como colar o código do verifica.py numa célula de um notebook do Kaggle e como comparar o resultado com os números do guia.
 ```
 
 Quer só o pedido, sem instalar nada? Ele está no [PROMPT.md](PROMPT.md): cole no chat da sua IA, preenchendo a sua tarefa. Um exemplo preenchido está em [exemplos/preenchido.md](exemplos/preenchido.md).
@@ -60,7 +60,7 @@ Disco: cerca de 20 GB guardados em `/kaggle/working` (o que não for salvo some 
 ### Baixar
 
 ```bash
-git clone https://github.com/inematds/kaggle-maquina-gratis.git
+git clone https://github.com/linnoff88-dev/arckhe-kaggle-maquina-gratis.git
 cd kaggle-maquina-gratis
 ```
 
@@ -108,4 +108,4 @@ python3 -I -m unittest discover -s tests
 
 ---
 
-[Guia](https://inematds.github.io/kaggle-maquina-gratis/guia/) · [INEMA.CLUB](https://inema.club)
+[Guia](https://linnoff88-dev.github.io/arckhe-kaggle-maquina-gratis/guia/) · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-kaggle-maquina-gratis)

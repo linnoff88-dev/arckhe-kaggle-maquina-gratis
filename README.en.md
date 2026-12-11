@@ -1,6 +1,6 @@
 # kaggle-maquina-gratis
 
-[![Kaggle's free machines, measured: find the one that fits your task](guia/assets/banner-en.jpg)](https://inematds.github.io/kaggle-maquina-gratis/guia/en/)
+[![Kaggle's free machines, measured: find the one that fits your task](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kaggle-maquina-gratis/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,14 +12,14 @@
 
 ## 📖 User guide
 
-Full guide (no technical knowledge needed): **https://inematds.github.io/kaggle-maquina-gratis/guia/en/**
+Full guide (no technical knowledge needed): **https://linnoff88-dev.github.io/arckhe-kaggle-maquina-gratis/guia/en/**
 
 ## Getting started without coding
 
 Open Claude Code or Codex in a folder of your own and paste:
 
 ```text
-Read the repository at https://github.com/inematds/kaggle-maquina-gratis (the README, PROMPT.md, and verifica.py). Explain in plain language what the kit is and what the script measures. Don't install or change anything until I say yes. Once I say yes, download the kit into a folder of mine, run the tests, and show me that they passed. Then tell me how to paste the code from verifica.py into a cell in a Kaggle notebook and compare the result with the numbers in the guide.
+Read the repository at https://github.com/linnoff88-dev/arckhe-kaggle-maquina-gratis (the README, PROMPT.md, and verifica.py). Explain in plain language what the kit is and what the script measures. Don't install or change anything until I say yes. Once I say yes, download the kit into a folder of mine, run the tests, and show me that they passed. Then tell me how to paste the code from verifica.py into a cell in a Kaggle notebook and compare the result with the numbers in the guide.
 ```
 
 Just want the prompt without installing anything? It's in [PROMPT.md](PROMPT.md) (in Portuguese). Fill in your task and paste it into your AI chat. A completed example is in [exemplos/preenchido.md](exemplos/preenchido.md) (in Portuguese).
@@ -60,7 +60,7 @@ Disk space: about 20 GB in `/kaggle/working` (anything you don't save disappears
 ### Download
 
 ```bash
-git clone https://github.com/inematds/kaggle-maquina-gratis.git
+git clone https://github.com/linnoff88-dev/arckhe-kaggle-maquina-gratis.git
 cd kaggle-maquina-gratis
 ```
 
@@ -110,4 +110,4 @@ The 9 tests cover memory readings, GPU detection (two T4s, empty output, and mal
 
 ---
 
-[User guide](https://inematds.github.io/kaggle-maquina-gratis/guia/en/) · [INEMA.CLUB](https://inema.club)
+[User guide](https://linnoff88-dev.github.io/arckhe-kaggle-maquina-gratis/guia/en/) · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-kaggle-maquina-gratis)
